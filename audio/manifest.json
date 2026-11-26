@@ -1,0 +1,192 @@
+[
+    {
+        "header":  "49-44-33-04-00-00-00-00",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA1NjA=",
+        "name":  "鸡汤来咯",
+        "id":  "soup",
+        "bytes":  135983
+    },
+    {
+        "header":  "49-44-33-04-00-00-00-00",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA1Nzc=",
+        "name":  "菜就多练",
+        "id":  "practice",
+        "bytes":  129839
+    },
+    {
+        "header":  "49-44-33-04-00-00-00-00",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA1Nzg=",
+        "name":  "以前是以前",
+        "id":  "past",
+        "bytes":  75311
+    },
+    {
+        "header":  "49-44-33-04-00-00-00-00",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA1ODA=",
+        "name":  "我是老六",
+        "id":  "sneaky",
+        "bytes":  53039
+    },
+    {
+        "header":  "49-44-33-04-00-00-00-00",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA2MDc=",
+        "name":  "元神启动",
+        "id":  "launch",
+        "bytes":  96047
+    },
+    {
+        "header":  "49-44-33-04-00-00-00-00",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA3MjU=",
+        "name":  "皇室战争嘿嘿哈",
+        "id":  "heheha",
+        "bytes":  26927
+    },
+    {
+        "header":  "49-44-33-04-00-00-00-00",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA2NTI=",
+        "name":  "tom嚎叫",
+        "id":  "tom",
+        "bytes":  79151
+    },
+    {
+        "header":  "49-44-33-04-00-00-00-00",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA2MDQ=",
+        "name":  "哼想逃",
+        "id":  "escape",
+        "bytes":  64559
+    },
+    {
+        "header":  "49-44-33-04-00-00-00-00",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA2MDU=",
+        "name":  "闪电旋风批",
+        "id":  "whirlwind",
+        "bytes":  117551
+    },
+    {
+        "header":  "49-44-33-04-00-00-00-00",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA1NjY=",
+        "name":  "橡皮鸭",
+        "id":  "duck",
+        "bytes":  29231
+    },
+    {
+        "id":  "bruh",
+        "name":  "bruh",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA2Njg=",
+        "bytes":  21071
+    },
+    {
+        "id":  "huh",
+        "name":  "哈？",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA2OTE=",
+        "bytes":  18307
+    },
+    {
+        "id":  "duang",
+        "name":  "duang1",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA2NzE=",
+        "bytes":  8719
+    },
+    {
+        "id":  "laugh",
+        "name":  "绷不住笑",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA3MzQ=",
+        "bytes":  99235
+    },
+    {
+        "id":  "headshot",
+        "name":  "boom 爆头",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA2Njc=",
+        "bytes":  104823
+    },
+    {
+        "id":  "easy",
+        "name":  "easy！",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA2NzI=",
+        "bytes":  23294
+    },
+    {
+        "id":  "ko",
+        "name":  "拳皇音效 KO",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA3MTM=",
+        "bytes":  18328
+    },
+    {
+        "id":  "bomb",
+        "name":  "斗地主-炸弹",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA3MTU=",
+        "bytes":  25123
+    },
+    {
+        "id":  "steve",
+        "name":  "史蒂夫受伤",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA1ODk=",
+        "bytes":  56879
+    },
+    {
+        "id":  "villager",
+        "name":  "村民被打",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA3MTg=",
+        "bytes":  61565
+    },
+    {
+        "id":  "bluecat",
+        "name":  "我来{蓝猫}",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA3MDc=",
+        "bytes":  36143
+    },
+    {
+        "id":  "courage",
+        "name":  "我们的勇气绝对不能动摇",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA3MDU=",
+        "bytes":  92207
+    },
+    {
+        "id":  "nice",
+        "name":  "nice",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA1Njk=",
+        "bytes":  59951
+    },
+    {
+        "id":  "ohhh",
+        "name":  "ohhhhhhhh",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA1Njc=",
+        "bytes":  116015
+    },
+    {
+        "id":  "again",
+        "name":  "W  我又来了嗷",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA2NjU=",
+        "bytes":  106354
+    },
+    {
+        "id":  "wilhelm",
+        "name":  "威廉尖叫",
+        "source":  "https://res.wx.qq.com/voice/getvoice?mediaid=MzY5MDUxMjY1M18xMDAwMDA1NjU=",
+        "bytes":  49199
+    },
+    {
+        "id":  "ngm",
+        "name":  "你干嘛",
+        "source":  "https://raw.githubusercontent.com/lyryblog/Jilehe/main/res/ngm.mp3",
+        "bytes":  32010
+    },
+    {
+        "id":  "ay",
+        "name":  "哎哟",
+        "source":  "https://raw.githubusercontent.com/lyryblog/Jilehe/main/res/ay.mp3",
+        "bytes":  11763
+    },
+    {
+        "id":  "hh",
+        "name":  "哈哈",
+        "source":  "https://raw.githubusercontent.com/lyryblog/Jilehe/main/res/hh.mp3",
+        "bytes":  18869
+    },
+    {
+        "id":  "nhf",
+        "name":  "你好烦",
+        "source":  "https://raw.githubusercontent.com/lyryblog/Jilehe/main/res/nhf.mp3",
+        "bytes":  27974
+    }
+]

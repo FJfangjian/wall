@@ -1,0 +1,1 @@
+window.WALL_COLORS=['#fb7299','#00aeec','#b8f5ff','#ffd5e5','#ffa9c6','#84dcff','#a0a6ff','#ff595e','#ff924c','#ffca3a','#fff18a','#8ac926','#37e65b','#20c8b9','#46dfcf','#1982c4','#4263eb','#6a4c93','#b86fdf','#ed7cc8'];

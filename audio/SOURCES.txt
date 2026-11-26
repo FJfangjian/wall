@@ -1,0 +1,8 @@
+梗音效来源记录
+
+素材索引页面：https://apps.yyh6.cn/qwyy/yxhj/
+音频地址与下载大小：见 manifest.json。
+网页原始名称与显示名称有两处文字修正：元神启动 → 原神启动；闪电旋风批 → 闪电旋风劈。
+
+现有 30 个实际 MP3 音频片段，包含恢复的 4 种蔡徐坤语音。新增语音来源：https://github.com/lyryblog/Jilehe/tree/main/res ，完整文件来源见 manifest.json。
+此记录仅记录下载来源，不代表取得商业授权，也不保证任何平台审核结果。
